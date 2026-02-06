@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>PDF AI Chatbot</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1>📄 PDF AI Chatbot</h1>
+
+    <!-- Upload Section -->
+    <div class="card">
+      <h2>Upload PDF</h2>
+      <input type="file" id="pdf" accept="application/pdf" />
+      <button onclick="uploadPDF()">Upload</button>
+      <p id="status"></p>
+    </div>
+
+    <!-- Question Section -->
+    <div class="card">
+      <h2>Ask a Question</h2>
+      <input
+        type="text"
+        id="question"
+        placeholder="Ask something from the PDF..."
+      />
+      <button onclick="ask()">Execute</button>
+    </div>
+
+    <!-- Answer Section -->
+    <div class="card">
+      <h2>Answer</h2>
+      <div id="answerBox">Waiting for question...</div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
